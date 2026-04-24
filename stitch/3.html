@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+
+<html class="light" lang="zh-TW"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "inverse-on-surface": "#f2f1ec",
+                        "background": "#faf9f4",
+                        "on-tertiary-fixed-variant": "#1d4c5e",
+                        "on-primary-fixed": "#001f2b",
+                        "surface-tint": "#446272",
+                        "primary-fixed-dim": "#abcbdd",
+                        "on-error": "#ffffff",
+                        "surface-bright": "#faf9f4",
+                        "on-secondary-container": "#71624e",
+                        "tertiary-fixed": "#bde9ff",
+                        "tertiary-container": "#aedbf1",
+                        "on-tertiary": "#ffffff",
+                        "error": "#ba1a1a",
+                        "on-secondary-fixed-variant": "#524532",
+                        "primary-fixed": "#c7e7fa",
+                        "surface-container-high": "#e9e8e3",
+                        "primary": "#446272",
+                        "error-container": "#ffdad6",
+                        "outline": "#72787c",
+                        "on-background": "#1b1c19",
+                        "surface-container": "#efeee9",
+                        "on-secondary-fixed": "#241a0b",
+                        "secondary": "#6b5c49",
+                        "inverse-surface": "#30312e",
+                        "primary-container": "#b9d9eb",
+                        "secondary-container": "#f4dfc6",
+                        "outline-variant": "#c2c7cb",
+                        "on-primary-fixed-variant": "#2c4b59",
+                        "tertiary-fixed-dim": "#a0cde3",
+                        "surface-container-highest": "#e3e3de",
+                        "on-primary": "#ffffff",
+                        "surface": "#faf9f4",
+                        "on-tertiary-container": "#346174",
+                        "secondary-fixed-dim": "#d7c3ac",
+                        "surface-container-low": "#f5f4ef",
+                        "on-surface-variant": "#42484b",
+                        "secondary-fixed": "#f4dfc6",
+                        "surface-container-lowest": "#ffffff",
+                        "inverse-primary": "#abcbdd",
+                        "on-error-container": "#93000a",
+                        "on-tertiary-fixed": "#001f2a",
+                        "on-surface": "#1b1c19",
+                        "surface-dim": "#dbdad5",
+                        "tertiary": "#376477",
+                        "on-primary-container": "#415f6f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "unit": "8px",
+                        "margin": "48px",
+                        "gutter": "24px",
+                        "section-gap": "80px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Plus Jakarta Sans"],
+                        "body-md": ["Plus Jakarta Sans"],
+                        "headline-md": ["Plus Jakarta Sans"],
+                        "headline-lg": ["Plus Jakarta Sans"],
+                        "label-sm": ["Plus Jakarta Sans"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "1.8", "fontWeight": "400"}],
+                        "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "headline-md": ["28px", {"lineHeight": "1.3", "fontWeight": "500"}],
+                        "headline-lg": ["40px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "label-sm": ["13px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-background text-on-surface font-body-md overflow-x-hidden">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b bg-white/90 backdrop-blur-sm border-slate-100/50 shadow-[0_4px_20px_-10px_rgba(185,217,235,0.3)]">
+<div class="flex justify-between items-center max-w-7xl mx-auto px-12 h-20">
+<div class="text-2xl font-bold text-sky-500 tracking-tighter font-['Plus_Jakarta_Sans']">何媽媽冰店</div>
+<div class="hidden md:flex items-center space-x-10">
+<a class="text-slate-500 hover:text-sky-400 transition-colors font-body-md" href="#">首頁</a>
+<a class="text-slate-500 hover:text-sky-400 transition-colors font-body-md" href="#">美味冰品</a>
+<a class="text-slate-500 hover:text-sky-400 transition-colors font-body-md" href="#">在地故事</a>
+<a class="text-sky-600 border-b-2 border-sky-400 pb-1 font-medium font-body-md" href="#">店鋪位置</a>
+</div>
+<div class="flex items-center space-x-6">
+<button class="p-2 text-slate-500 hover:bg-sky-50/50 rounded-lg transition-all duration-300 active:scale-98">
+<span class="material-symbols-outlined" data-icon="shopping_bag">shopping_bag</span>
+</button>
+<button class="p-2 text-slate-500 hover:bg-sky-50/50 rounded-lg transition-all duration-300 active:scale-98">
+<span class="material-symbols-outlined" data-icon="account_circle">account_circle</span>
+</button>
+</div>
+</div>
+</nav>
+<main class="pt-20">
+<!-- Hero Story Section (Japanese "Ma" Concept) -->
+<section class="max-w-7xl mx-auto px-12 py-24 text-center">
+<span class="font-label-sm text-primary tracking-widest block mb-4">LOCATIONS</span>
+<h1 class="font-headline-lg text-on-surface mb-8">尋找那抹清涼</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                隱身於靜謐的小巷，我們用一碗冰，款待每一顆渴望清涼的心。在溫潤的木質空間裡，感受夏日微風。
+            </p>
+</section>
+<!-- Location Section (Asymmetric Bento-inspired Layout) -->
+<section class="max-w-7xl mx-auto px-12 mb-section-gap">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+<!-- Info Card -->
+<div class="lg:col-span-5 flex flex-col gap-8">
+<div class="bg-surface-container-lowest p-10 rounded-xl shadow-[0_4px_30px_-10px_rgba(68,98,114,0.05)] border border-outline-variant/30">
+<div class="space-y-12">
+<div>
+<h3 class="font-headline-md text-primary mb-6 flex items-center gap-3">
+<span class="material-symbols-outlined text-sky-400" data-icon="location_on">location_on</span>
+                                    龍井總店
+                                </h3>
+<div class="space-y-4">
+<div class="flex items-start gap-4">
+<span class="font-label-sm text-secondary uppercase pt-1">Address</span>
+<p class="font-body-md text-on-surface">434 臺中市龍井區臺灣大道五段3巷6弄32號</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="font-label-sm text-secondary uppercase pt-1">Phone</span>
+<p class="font-body-md text-on-surface">04 2632 8855</p>
+</div>
+<div class="flex items-start gap-4">
+<span class="font-label-sm text-secondary uppercase pt-1">Hours</span>
+<p class="font-body-md text-on-surface">11:00 AM – 10:00 PM (Daily)</p>
+</div>
+</div>
+</div>
+<div class="pt-8 border-t border-outline-variant/20 flex gap-4">
+<button class="flex-1 bg-primary text-on-primary py-4 rounded-lg font-label-sm uppercase tracking-widest hover:bg-on-tertiary-container transition-colors shadow-sm active:scale-[0.98]">
+                                    預約位置
+                                </button>
+<button class="p-4 border border-outline-variant text-primary rounded-lg hover:bg-primary-container/10 transition-colors">
+<span class="material-symbols-outlined" data-icon="directions">directions</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Subtle Decorative Card -->
+<div class="bg-secondary-container/30 p-8 rounded-xl flex items-center justify-between overflow-hidden relative">
+<div class="z-10">
+<h4 class="font-headline-md text-on-secondary-container mb-2">手作の溫度</h4>
+<p class="font-body-md text-on-secondary-fixed-variant">每日鮮果現切，堅持最純粹的美味。</p>
+</div>
+<div class="absolute -right-8 opacity-20">
+<span class="material-symbols-outlined text-[120px]" data-icon="ice_cream">icecream</span>
+</div>
+</div>
+</div>
+<!-- Map Card -->
+<div class="lg:col-span-7 bg-surface-container-low rounded-xl overflow-hidden shadow-[0_4px_30px_-10px_rgba(68,98,114,0.05)] border border-outline-variant/30 min-h-[500px]">
+<div class="w-full h-full relative">
+<!-- Simulated Google Map with light styling -->
+<div class="absolute inset-0 bg-[#e5e3df]">
+<img class="w-full h-full object-cover grayscale-[0.2] sepia-[0.1] opacity-90" data-alt="a minimalist, clean overhead map view of a city neighborhood with soft pastel colors and clear street indicators in Japanese style" data-location="Taichung, Taiwan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDLFzYGhXIj1XoSl6Dm-SbTU4ZnxHl-scmhr7-6XBHdzC_s8gsxmsB10mlFj8AmHi34LThu1LTRMUsIQb8wGEwRc0fINufozRKstavuFyr4VT5-9opYoEgtdyOMVQc03mGlRofqHaGDOvG-WlI7VfTQLFp3GFCYTBPfzm0ldTOzkycuFCBtB45Qy1jclZ8O_WLIQAnJMfVjqLc623ZiS3aVQQCXhM0TKoEAUk7vqIFVwqR4kvbuZs6u6Dg1FkivwYX_duEf0ZZm-CB2"/>
+</div>
+<!-- Custom Map Overlay -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2">
+<div class="relative">
+<div class="absolute -top-12 -left-1/2 whitespace-nowrap bg-white px-4 py-2 rounded-full shadow-lg border border-sky-100 flex items-center gap-2">
+<span class="w-2 h-2 bg-sky-400 rounded-full animate-pulse"></span>
+<span class="text-sm font-medium">何媽媽冰店 在這裡</span>
+</div>
+<span class="material-symbols-outlined text-primary text-5xl drop-shadow-md" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+</div>
+<!-- Map Controls (UI Decoration) -->
+<div class="absolute bottom-6 right-6 flex flex-col gap-2">
+<button class="w-10 h-10 bg-white rounded-lg shadow-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="add">add</span>
+</button>
+<button class="w-10 h-10 bg-white rounded-lg shadow-md flex items-center justify-center text-on-surface-variant hover:text-primary transition-colors">
+<span class="material-symbols-outlined text-lg" data-icon="remove">remove</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Social/Contact CTA -->
+<section class="max-w-7xl mx-auto px-12 mb-section-gap">
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<a class="group flex items-center p-8 bg-surface-container rounded-xl transition-all hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined text-primary text-3xl mr-6 transition-transform group-hover:scale-110" data-icon="mail">mail</span>
+<div>
+<p class="font-label-sm text-secondary">Email Us</p>
+<p class="font-body-md text-on-surface">hello@hemama.ice</p>
+</div>
+</a>
+<a class="group flex items-center p-8 bg-surface-container rounded-xl transition-all hover:bg-surface-container-high" href="tel:0426328855">
+<span class="material-symbols-outlined text-primary text-3xl mr-6 transition-transform group-hover:scale-110" data-icon="call">call</span>
+<div>
+<p class="font-label-sm text-secondary">Call Support</p>
+<p class="font-body-md text-on-surface">04 2632 8855</p>
+</div>
+</a>
+<a class="group flex items-center p-8 bg-surface-container rounded-xl transition-all hover:bg-surface-container-high" href="#">
+<span class="material-symbols-outlined text-primary text-3xl mr-6 transition-transform group-hover:scale-110" data-icon="share">share</span>
+<div>
+<p class="font-label-sm text-secondary">Follow Social</p>
+<p class="font-body-md text-on-surface">@hemama_ice</p>
+</div>
+</a>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full border-t border-stone-200 bg-stone-50">
+<div class="flex flex-col items-center py-16 space-y-8 max-w-7xl mx-auto px-12">
+<div class="text-lg font-semibold text-slate-400 font-['Plus_Jakarta_Sans'] tracking-widest">何媽媽冰店</div>
+<div class="flex flex-wrap justify-center gap-x-12 gap-y-4">
+<a class="text-slate-400 hover:text-sky-500 transition-colors duration-500 font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase" href="#">服務條款</a>
+<a class="text-slate-400 hover:text-sky-500 transition-colors duration-500 font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase" href="#">隱私政策</a>
+<a class="text-slate-400 hover:text-sky-500 transition-colors duration-500 font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase" href="#">加盟諮詢</a>
+<a class="text-slate-400 hover:text-sky-500 transition-colors duration-500 font-['Plus_Jakarta_Sans'] text-sm tracking-widest uppercase" href="#">聯絡我們</a>
+</div>
+<div class="text-center space-y-2">
+<p class="text-slate-400 text-sm opacity-80">434臺中市龍井區臺灣大道五段3巷6弄32號</p>
+<p class="text-slate-400 text-sm opacity-80">© 2024 何媽媽冰店．以「真」入味，以「誠」待客。</p>
+</div>
+<!-- Language/Region Selector -->
+<div class="flex items-center gap-4 pt-4">
+<span class="material-symbols-outlined text-slate-300 text-sm" data-icon="language">language</span>
+<span class="text-xs text-slate-400 font-label-sm uppercase tracking-widest">Traditional Chinese / Taiwan</span>
+</div>
+</div>
+</footer>
+</body></html>
